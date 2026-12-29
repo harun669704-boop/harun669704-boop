@@ -329,14 +329,3 @@ Bachelor of Commerce (B.Com)
 ---
 ⭐ Thank you for visiting my profile!
 
----
-⭐ Thank you for visiting my profile!
-
----
-⭐ Thank you for visiting my profile!
-
-- GitHub: https://github.com/harun669704-boop
-- LinkedIn: Add your LinkedIn profile link
-
----
-⭐ Thank you for visiting my profile!
